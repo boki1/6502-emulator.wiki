@@ -1,4 +1,4 @@
-_Go to the bulgarian version by clicking [here]()_
+_За версията на български кликнете [тук](https://github.com/boki1/6502-emulator/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE)_
 
 -----------
 
